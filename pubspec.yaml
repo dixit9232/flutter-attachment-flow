@@ -1,0 +1,54 @@
+name: flutter_attachment_flow
+description: Reusable Flutter attachment workflows for file picking, validation, preview, image compression, bounded upload queues and draft recovery.
+version: 0.1.0
+homepage: https://dixit-pambhar.vercel.app/
+funding:
+  - https://buymeacoffee.com/dixitpambhf
+topics:
+  - attachments
+  - file-picker
+  - forms
+  - file-upload
+  - flutter
+screenshots:
+  - description: "Attachment Studio dashboard in light mode"
+    path: doc/images/dashboard.png
+  - description: "Attachment Studio dashboard in dark mode"
+    path: doc/images/dashboard-dark.png
+  - description: "Validated resume in a job application workflow"
+    path: doc/images/job-application.png
+  - description: "Invalid document validation message"
+    path: doc/images/validation-error.png
+  - description: "Ecommerce photo compression and ready status"
+    path: doc/images/product-photos.png
+  - description: "Chat document attachment and queue controls"
+    path: doc/images/chat-attachment.png
+  - description: "Expense claim with a validated receipt"
+    path: doc/images/expense-receipt.png
+  - description: "Metadata-only draft recovery review"
+    path: doc/images/draft-recovery.png
+  - description: "Attachment upload lab with queue controls"
+    path: doc/images/upload-lab.png
+environment:
+  sdk: '>=3.14.0 <4.0.0'
+  flutter: '>=3.50.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  cross_file: ^0.3.5+5
+  crypto: ^3.0.8
+  mime: ^2.1.0
+  file_selector: ^1.1.0
+  image_picker: ^1.2.4
+  image: ^4.14.0
+  material_ui: ^1.14.0
+  dio: ^5.11.1
+  http_parser: ^4.1.2
+  web: ^1.1.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  image_picker_platform_interface: ^2.11.2
+  file_selector_platform_interface: ^2.7.0
+flutter:
